@@ -1,68 +1,126 @@
-# EduVault
+# EduVault – Student Donor & Funding Management System
 
-EduVault is a desktop-based student funding management system developed in C# using Windows Forms. It streamlines the end-to-end funding application lifecycle, from student onboarding and application submission to document handling and status tracking.
+A C# desktop application designed to connect students requiring financial assistance with donors who have available funding. EduVault streamlines the funding process through student registration, supporting document submissions, administrative verification and automated donor allocation.
 
-The system is designed with a structured workflow to ensure efficient capture of student data, secure document submission, and reliable tracking of funding applications.
+## Overview
 
----
+EduVault is a student funding management platform that facilitates the relationship between students seeking financial assistance and donors willing to provide funding.
 
-## Key Capabilities
+The system provides a structured process for submitting and reviewing student documentation, allowing administrators to assess applications and facilitate the allocation of eligible students to donors with available funding.
 
-- Centralised student profile management (personal, academic, and contact details)
-- Structured funding application workflow with configurable assistance categories
-- Application tracking with reference generation and status visibility
-- Secure document upload module for supporting files (ID, transcripts, proof of residence, income, motivation letter)
-- Password reset and account recovery functionality
+By digitising document submissions and administrative review, EduVault aims to improve the organisation, transparency and efficiency of student funding administration.
 
----
+## Key Features
 
-## Data & Database Integration
+### Student Management
+- Student registration and profile management.
+- Submission of required supporting documentation.
+- Ability to upload documents for administrative review.
+- Participation in the student funding application process.
 
-- SQL-based database for persistent storage of student profiles, applications, and status updates
-- Relational data model linking students, applications, and uploaded documents
-- Efficient data retrieval for profile loading and application tracking
-- Structured queries for maintaining data consistency across modules
+### Document Management
+- Upload and submission of required student documents.
+- Centralised management of submitted documentation.
+- Administrative access to review supporting documents.
+- Document verification as part of the funding approval process.
 
----
+### Administrative Management
+- Administrative access to student information.
+- Review and assessment of submitted documents.
+- Verification of student documentation.
+- Management of the funding allocation process.
 
-## Document Handling & Security
+### Donor Management and Funding Allocation
+- Management of donors and their available funding.
+- Identification of donors with available funding.
+- Automated assignment of eligible students to suitable donors.
+- Allocation based on donor funding availability.
 
-- File upload system for handling PDF and image-based supporting documents
-- Server-side validation of file type and size constraints
-- Secure file storage with controlled directory structure
-- Prevention of invalid or unauthorised file execution through input validation
-- Separation of file metadata (database) and physical file storage
+## How the System Works
 
----
+The platform follows a structured student funding workflow:
 
-## Architecture & Design
+1. **Student Registration:** Students register and provide their required information.
+2. **Document Submission:** Students upload the supporting documents required for their funding applications.
+3. **Administrative Review:** Administrators review submitted documentation and assess student eligibility.
+4. **Approval:** Eligible applications proceed through the administrative approval process.
+5. **Donor Allocation:** The system facilitates automated assignment of eligible students to donors with available funding.
+6. **Funding Management:** The platform supports the organisation of student-donor allocations.
 
-- Layered Windows Forms architecture (modular UI design)
-- Event-driven programming model for user interactions
-- Separation of concerns between UI, business logic, and data access layers
-- Scalable structure for future backend integration
+## User Roles
 
----
+| User Role | Responsibilities |
+|---|---|
+| Student | Register, manage information and upload required supporting documents. |
+| Administrator | Review student submissions, verify documentation and oversee funding allocations. |
+| Donor | Provide financial support through available funding. |
 
 ## Technology Stack
 
-- C# (.NET Framework)
-- Windows Forms (WinForms)
-- Microsoft SQL Server
-- Visual Studio IDE
+| Category | Technology |
+|---|---|
+| Programming Language | C# |
+| Desktop Framework | Windows Forms |
+| Development Environment | Microsoft Visual Studio |
+| Application Design | Object-Oriented Programming |
+| Database | Project database implementation |
 
----
+## Application Architecture
 
-## Project Objective
+EduVault is designed around the interaction between three primary user roles: students, administrators and donors.
 
-This project demonstrates practical implementation of full-stack desktop application principles, including database integration, secure file handling, and workflow-based system design. It simulates a real-world funding administration platform with emphasis on data integrity, security, and usability.
+- **Student Module:** Handles student information and supporting document submissions.
+- **Administrative Module:** Supports document review, verification and funding administration.
+- **Donor Module:** Represents available donor funding and supports student-donor allocation.
+- **Allocation Process:** Facilitates the assignment of eligible students to donors based on funding availability.
 
----
+## Getting Started
 
-## Execution
+### Prerequisites
 
-1. Clone the repository  
-2. Open the solution in Visual Studio  
-3. Restore SQL database (if applicable)  
-4. Update connection string in configuration file  
-5. Build and run the application  
+- Windows operating system.
+- Microsoft Visual Studio.
+- C# and Windows Forms development support.
+- Any additional dependencies required by the project.
+
+### Installation
+
+**1. Clone the repository**
+
+```bash
+git clone https://github.com/MakovhaThendo/EduVault-C-Sharp-Project.git
+```
+
+**2. Open the project**
+
+Open the solution or project file in Microsoft Visual Studio.
+
+**3. Build the application**
+
+Restore any required dependencies and build the solution.
+
+**4. Run**
+
+Launch the application through Visual Studio.
+
+## Project Objectives
+
+EduVault demonstrates how software development can be applied to a practical student funding challenge through:
+
+- Desktop application development.
+- Object-oriented programming.
+- Multi-user system design.
+- Document submission and administrative verification.
+- Donor and funding management.
+- Automated allocation workflows.
+
+## Project Author
+
+**Makovha Thendo Leon**
+
+Computer Science & Information Systems  
+University of the Witwatersrand
+
+## Repository
+
+[View EduVault on GitHub](https://github.com/MakovhaThendo/EduVault-C-Sharp-Project)
